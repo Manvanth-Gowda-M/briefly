@@ -1,0 +1,9 @@
+{
+  "name": "briefly",
+  "version": "1.0.0",
+  "description": "Lightweight extractive text summarization engine",
+  "main": "index.js",
+  "bin": {
+    "briefly": "./bin/briefly.js"
+  }
+}
