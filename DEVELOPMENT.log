@@ -14,3 +14,4 @@
 [2025-05-19T08:59:48.000Z] feat: add validation layer
 [2025-05-19T10:15:30.000Z] perf: optimize search algorithm
 [2025-05-20T03:54:34.000Z] perf: optimize search algorithm
+[2025-05-23T03:32:11.000Z] fix: fix argument parsing
