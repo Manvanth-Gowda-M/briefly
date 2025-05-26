@@ -18,3 +18,4 @@
 [2025-05-23T05:13:03.000Z] chore: refactor internal structure
 [2025-05-23T05:31:58.000Z] perf: improve execution speed
 [2025-05-26T04:20:18.000Z] perf: optimize memory usage
+[2025-05-26T05:25:49.000Z] fix: handle edge case in input
