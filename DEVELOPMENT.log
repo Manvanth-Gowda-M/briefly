@@ -21,3 +21,4 @@
 [2025-05-26T05:25:49.000Z] fix: handle edge case in input
 [2025-05-27T04:05:04.000Z] chore: update dependencies
 [2025-05-27T04:32:58.000Z] feat: implement async handling
+[2025-05-27T05:37:10.000Z] chore: refactor internal structure
