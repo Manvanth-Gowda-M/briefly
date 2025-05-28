@@ -25,3 +25,4 @@
 [2025-05-27T07:05:02.000Z] fix: fix argument parsing
 [2025-05-27T07:53:03.000Z] feat: add core logic
 [2025-05-27T08:46:18.000Z] chore: add unit tests
+[2025-05-28T03:52:44.000Z] chore: optimize build script
