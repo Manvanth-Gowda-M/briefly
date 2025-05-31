@@ -37,3 +37,4 @@
 [2025-05-30T08:39:45.000Z] feat: implement async handling
 [2025-05-30T10:17:43.000Z] feat: add validation layer
 [2025-05-30T10:48:30.000Z] fix: fix race condition
+[2025-05-31T04:13:05.000Z] fix: resolve memory leak
