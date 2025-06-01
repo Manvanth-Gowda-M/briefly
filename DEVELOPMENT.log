@@ -39,3 +39,4 @@
 [2025-05-30T10:48:30.000Z] fix: fix race condition
 [2025-05-31T04:13:05.000Z] fix: resolve memory leak
 [2025-05-31T04:50:24.000Z] perf: reduce bundle size
+[2025-06-01T04:02:58.000Z] fix: resolve memory leak
