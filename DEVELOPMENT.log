@@ -43,3 +43,4 @@
 [2025-06-02T03:31:08.000Z] chore: refactor internal structure
 [2025-06-02T05:15:24.000Z] perf: optimize memory usage
 [2025-06-03T03:47:11.000Z] feat: add plugin architecture
+[2025-06-04T04:07:11.000Z] feat: implement async handling
