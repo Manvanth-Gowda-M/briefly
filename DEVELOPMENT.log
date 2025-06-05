@@ -50,3 +50,4 @@
 [2025-06-04T07:37:54.000Z] fix: handle edge case in input
 [2025-06-04T08:31:26.000Z] perf: improve execution speed
 [2025-06-04T09:40:55.000Z] chore: cleanup redundant code
+[2025-06-05T03:49:14.000Z] chore: add unit tests
