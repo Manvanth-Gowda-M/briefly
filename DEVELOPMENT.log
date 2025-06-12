@@ -76,3 +76,4 @@
 [2025-06-12T03:44:08.000Z] fix: fix argument parsing
 [2025-06-12T04:40:32.000Z] feat: add validation layer
 [2025-06-12T06:22:31.000Z] chore: update dependencies
+[2025-06-12T06:40:23.000Z] perf: reduce bundle size
