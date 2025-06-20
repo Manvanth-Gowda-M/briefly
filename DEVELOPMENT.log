@@ -102,3 +102,4 @@
 [2025-06-19T07:50:45.000Z] chore: add unit tests
 [2025-06-19T09:08:33.000Z] chore: refactor internal structure
 [2025-06-19T09:48:28.000Z] perf: reduce bundle size
+[2025-06-20T03:35:07.000Z] feat: add plugin architecture
