@@ -103,3 +103,4 @@
 [2025-06-19T09:08:33.000Z] chore: refactor internal structure
 [2025-06-19T09:48:28.000Z] perf: reduce bundle size
 [2025-06-20T03:35:07.000Z] feat: add plugin architecture
+[2025-06-20T05:13:16.000Z] chore: cleanup redundant code
