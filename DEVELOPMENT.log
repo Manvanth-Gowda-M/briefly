@@ -115,3 +115,4 @@
 [2025-06-23T10:47:14.000Z] chore: improve documentation
 [2025-06-24T03:37:14.000Z] perf: reduce bundle size
 [2025-06-24T04:50:17.000Z] chore: optimize build script
+[2025-06-24T05:32:43.000Z] fix: patch security vulnerability
