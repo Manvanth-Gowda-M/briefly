@@ -118,3 +118,4 @@
 [2025-06-24T05:32:43.000Z] fix: patch security vulnerability
 [2025-06-24T07:03:07.000Z] fix: fix argument parsing
 [2025-06-24T08:26:24.000Z] feat: add config support
+[2025-06-24T08:38:58.000Z] chore: refactor internal structure
