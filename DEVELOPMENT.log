@@ -121,3 +121,4 @@
 [2025-06-24T08:38:58.000Z] chore: refactor internal structure
 [2025-06-24T09:53:46.000Z] chore: update dependencies
 [2025-06-25T03:43:50.000Z] perf: improve execution speed
+[2025-06-26T04:22:33.000Z] chore: add unit tests
