@@ -125,3 +125,4 @@
 [2025-06-26T04:34:14.000Z] fix: resolve memory leak
 [2025-06-27T04:03:01.000Z] perf: optimize memory usage
 [2025-06-27T04:53:17.000Z] feat: implement new module
+[2025-06-27T05:37:40.000Z] feat: add config support
